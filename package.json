@@ -1,0 +1,14 @@
+{
+  "name": "automacaocypress",
+  "version": "1.0.0",
+  "description": "Projeto Teste Site Nasa",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress open"
+  },
+  "author": "Erika Santana",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  }
+}
